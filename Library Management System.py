@@ -17,7 +17,6 @@ books = {
     "1007": {"Title": "Snow & Poison", "Author": "Melissa de la Cruz", "Status": "Available"},
     "1008": {"Title": "Akata Witch", "Author": "Nnedi Okorafor", "Status": "Issued"},
     "1009": {"Title": "Midnight Strikes", "Author": "Zeba Shahnaz", "Status": "Available"},
-    "1010": {"Title": "Off With Their Heads", "Author": "Zoe Hana Mikuta", "Status": "Issued"},
 }
 
 def addBook():
